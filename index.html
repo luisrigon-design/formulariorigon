@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>FORMULÁRIO HTML</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+        }
+
+        .container {
+            width: 700px;
+            margin: 50px auto;
+            background-color: #cfd3d6;
+            padding: 40px;
+            border-radius: 5px;
+        }
+
+        .form-group {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            margin-bottom: 30px;
+        }
+
+        label {
+            width: 200px;
+            font-size: 18px;
+        }
+
+        input {
+            flex: 1;
+            padding: 10px;
+            border: none;
+            border-radius: 8px;
+            background-color: #999;
+            color: white;
+            font-size: 16px;
+        }
+
+        input::placeholder {
+            color: #ddd;
+        }
+
+        .buttons {
+            margin-top: 40px;
+        }
+
+        button {
+            padding: 15px 40px;
+            margin-right: 20px;
+            border: none;
+            border-radius: 10px;
+            background-color: #999;
+            font-weight: bold;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #e62828;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>HTML Form</h1>
+
+        <form id="formulario" action="salvar.php" method="POST">
+            <div class="form-group">
+                <label>Name :</label>
+                <input type="text" id="nome" name="nome">
+            </div>
+
+            <div class="form-group">
+                <label>sobenome :</label>
+                <input type="text" id="sobrenome" name="sobrenome">
+            </div>
+
+            <div class="form-group">
+                <label>Date of Birth :</label>
+                <input type="date" id="data" name="data">
+            </div>
+
+            <div class="form-group">
+                <label>Email id :</label>
+                <input type="email" id="email" name="email">
+            </div>
+
+            <div class="form-group">
+                <label>Mobile Number :</label>
+                <input type="tel" id="tel" name="tel">
+            </div>
+
+            <div class="buttons">
+                <button type="submit">SUBMIT</button>
+                <button type="reset">RESET</button>
+            </div>
+        </form>
+    </div>
+
+    <script>
+        document.getElementById("formulario").addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            let nome = document.getElementById("nome").value;
+            let sobrenome = document.getElementById("sobrenome").value;
+            let data = document.getElementById("data").value;
+            let email = document.getElementById("email").value;
+            let tel = document.getElementById("tel").value;
+
+            if (nome === "") {
+                alert("Preencha o primeiro nome!");
+                return;
+            }
+
+            if (sobrenome === "") {
+                alert("Preencha o sobrenome!");
+                return;
+            }
+
+            if (data === "") {
+                alert("Informe a data de nascimento!");
+                return;
+            }
+
+            if (!email.includes("@")) {
+                alert("Digite um e-mail válido!");
+                return;
+            }
+
+            if (tel.length < 8) {
+                alert("Digite um telefone válido!");
+                return;
+            }
+           
+            alert("Formulário enviado com sucesso!");
+
+            this.submit();
+        });
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,90 @@
+body {
+    background-color: blue;
+    color: black;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.titulo-fraktur {
+     font-family: 'unifrakturmaguntia',serif;
+     font-weight: bold;
+     text-align: center;
+     font-size: 2.5rem;
+     margin-top: 20px;
+}
+
+
+.container {
+    width: 100%;
+    max-width: 600px;
+    margin: 30px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+img {
+    width: 40%;
+    margin-bottom: 20px;
+}
+
+
+form {
+    width: 100%;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+label {
+    font-size: 16px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+
+input {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    background-color: #f9f9f9;
+    font-size: 16px;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+
+.btn-group {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 20px;
+}
+ 
+button {
+    flex: 1;
+    padding: 12px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.btn-enviar {
+    background-color: black;
+    color: whitesmoke;
+}
+
+.btn-limpar{
+    background-color: black;
+    color: whitesmoke;
+}
